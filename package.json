@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "Direction.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"No tests specified\" && exit 0"
   },
   "repository": {
     "type": "git",
@@ -13,9 +14,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/samihamuhabathulla-jpg/Typescript/issues"
   },
-  "homepage": "https://github.com/samihamuhabathulla-jpg/Typescript#readme"
+  "homepage": "https://github.com/samihamuhabathulla-jpg/Typescript#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/prompt-sync": "^4.2.3",
+    "typescript": "^6.0.3"
+  }
 }
