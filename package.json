@@ -19,10 +19,12 @@
   },
   "homepage": "https://github.com/samihamuhabathulla-jpg/Typescript#readme",
   "dependencies": {
-    "prompt-sync": "^4.2.0"
+    "prompt-sync": "^4.2.0",
+    "readline-sync": "^1.4.10"
   },
   "devDependencies": {
     "@types/prompt-sync": "^4.2.3",
+    "@types/readline-sync": "^1.4.8",
     "typescript": "^6.0.3"
   }
 }
