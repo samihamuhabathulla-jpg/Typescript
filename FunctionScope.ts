@@ -1,11 +1,16 @@
 function someFn1(){
     if(true){
-        var localVar=1000
-        console.log("1: ",localVar)
+        var localVar = 1000;
+        console.log("1:", localVar);
     }
-    console.log("2:",localVar)
+
+    console.log("2:", localVar);
+
     function nested(){
-        console.log("3:",localVar)
+        console.log("3:", localVar);
     }
+
+    nested();
 }
-someFn()
+
+someFn1();
